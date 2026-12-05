@@ -1126,10 +1126,8 @@ For inquiries, project discussions, collaboration or technical information, plea
 
 **Phone:** 0703643877
 
-**Project Repository:**  
-https://github.com/farhanrahmananik/warehouse-management-laravel
 
----
+
 
 ## Project Summary
 
