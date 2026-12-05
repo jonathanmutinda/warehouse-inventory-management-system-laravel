@@ -874,31 +874,22 @@ Before installing the application, ensure that the following are available:
 - XAMPP or another compatible PHP development environment.
 - Git.
 
-## 10.2 Clone the repository
 
-```bash
-git clone https://github.com/farhanrahmananik/warehouse-management-laravel.git
-```
 
-Navigate into the project:
 
-```bash
-cd warehouse-management-laravel
-```
-
-## 10.3 Install PHP dependencies
+## 10.2 Install PHP dependencies
 
 ```bash
 composer install
 ```
 
-## 10.4 Install frontend dependencies
+## 10.3 Install frontend dependencies
 
 ```bash
 npm install
 ```
 
-## 10.5 Configure environment variables
+## 10.4 Configure environment variables
 
 Create the environment configuration file:
 
@@ -918,7 +909,7 @@ Generate the Laravel application key:
 php artisan key:generate
 ```
 
-## 10.6 Configure the database
+## 10.5 Configure the database
 
 Create a MySQL database, for example:
 
@@ -943,7 +934,7 @@ DB_PASSWORD=
 
 Use the actual username and password configured in your MySQL installation.
 
-## 10.7 Configure the initial administrator
+## 10.6 Configure the initial administrator
 
 The Super Admin seeder uses environment variables.
 
@@ -957,21 +948,20 @@ SEED_SUPER_ADMIN_PASSWORD="Use-A-Strong-Password"
 
 Keep these values private and do not commit your `.env` file.
 
-## 10.8 Run database migrations and seeders
+## 10.7 Run database migrations and seeders
 
 ```bash
 php artisan migrate --seed
 ```
-
 This creates the database tables and runs the available seeders.
 
-## 10.9 Build frontend assets
+## 10.8 Build frontend assets
 
-```bash
+```bas
 npm run build
 ```
 
-## 10.10 Start the development server
+## 10.9 Start the development server
 
 ```bash
 php artisan serve
