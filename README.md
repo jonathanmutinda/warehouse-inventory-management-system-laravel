@@ -1128,3 +1128,10 @@ It combines Laravel's MVC architecture, database migrations, Eloquent relationsh
 The project provides a foundation for reliable warehouse operations by maintaining accurate stock balances, preserving transaction history and providing controlled access to important inventory functions.
 
 **Developed using Laravel 12, PHP, MySQL and Bootstrap 5.**
+
+
+Application Screenshots
+
+Explore the main modules and interfaces of the Warehouse and Inventory Management System
+![login page](image.png)
+![Dashboard](image-1.png)
